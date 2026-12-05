@@ -1,7 +1,5 @@
 import { spawnSync } from 'node:child_process';
 
-const temporaryAdvisory = 'https://github.com/advisories/GHSA-fc5q-39xc-vjpf';
-const exceptionExpires = Date.parse('2026-12-01T00:00:00Z');
 const windows = process.platform === 'win32';
 const args = ['audit', '--audit-level=high', '--json'];
 const audit = spawnSync(windows ? ['npm', ...args].join(' ') : 'npm', windows ? [] : args, {
@@ -23,21 +21,8 @@ if (report.auditReportVersion !== 2 || report.error || !report.vulnerabilities) 
 const advisories = Object.values(report.vulnerabilities).flatMap(({ via }) =>
   via.filter((entry) => typeof entry !== 'string'),
 );
-const blocking = advisories.filter(
-  ({ severity }) => severity === 'high' || severity === 'critical',
-);
-const hasException = blocking.some(
-  ({ name, severity, url }) =>
-    name === 'picomatch' && severity === 'high' && url === temporaryAdvisory,
-);
-const activeException = hasException && Date.now() < exceptionExpires;
-const fatal = blocking.filter(
-  ({ name, severity, url }) =>
-    !(activeException && name === 'picomatch' && severity === 'high' && url === temporaryAdvisory),
-);
-
+const fatal = advisories.filter(({ severity }) => severity === 'high' || severity === 'critical');
 for (const { severity, name, title, url } of advisories) {
   console.log(`${severity}: ${name} · ${title} · ${url}`);
 }
-if (activeException) console.warn(`Excepción temporal hasta 2026-12-01 UTC: ${temporaryAdvisory}`);
-if (fatal.length || (audit.status !== 0 && !activeException)) process.exitCode = 1;
+if (fatal.length || audit.status !== 0) process.exitCode = 1;
