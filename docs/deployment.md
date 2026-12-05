@@ -50,3 +50,5 @@ El usuario autorizó preparar el PR #14 y publicar la versión aprobada. Main de
 ## Auditoría de dependencias
 
 El control `quality` ejecuta `scripts/audit-dependencies.mjs` en el sitio y en el Studio y bloquea cualquier aviso alto o crítico, además de los errores al consultar el registro. No hay excepciones activas: la excepción temporal de `picomatch` GHSA-fc5q-39xc-vjpf venció el 1 de diciembre de 2026 y se retiró el 4 de diciembre de 2026, con el aviso retirado en GitHub Advisory y ambos lockfiles en versiones corregidas (picomatch 2.3.2 y 4.0.7).
+
+El Studio fija `ws` 8.23.0 mediante un override acotado a `@module-federation/dts-plugin`, que trae `ws` 8.21.3 exacto (afectado por GHSA-37g9-w4hg-h9qr). Es la versión corregida más baja de la misma mayor; no se actualizó `sanity`. Retirar el override cuando `@module-federation/dts-plugin` traiga por sí mismo una versión corregida.
