@@ -7,6 +7,9 @@
   padding: 0;
   margin: 28px 0 0;
 }
+.news-album .ps-news-tools {
+  padding-top: 0;
+}
 .news-album .news-album-item {
   min-width: 0;
 }
@@ -145,8 +148,12 @@
 }
 .news-album .news-album-summary {
   margin: 0;
-  font-size: 1.125rem;
+  font-size: 1.0625rem;
   line-height: 1.55;
+  color: var(--ink);
+}
+.news-album .news-album-lead .news-album-summary {
+  font-size: 1.125rem;
   color: #e9e2d4;
 }
 .news-album .news-album-button {

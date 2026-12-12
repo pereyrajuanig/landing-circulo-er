@@ -1,6 +1,5 @@
 ---
 import { getCollection } from 'astro:content';
-import SectionHeading from './SectionHeading.astro';
 import NewsPhoto from '../NewsPhoto.astro';
 import { leadFirst, newsDate, publishedNews } from '../../lib/news';
 import '../../styles/news-album.css';
@@ -34,12 +33,9 @@ const items = leadFirst(publishedNews(await getCollection('news'))).slice(0, ful
         </div>
       </header>
     ) : (
-      <SectionHeading
-        id="ps-news-title"
-        eyebrow="La vida del Círculo"
-        title="Lo que pasa en el Círculo"
-        description="Actividades, logros y encuentros de la sede y las filiales."
-      />
+      <h2 id="ps-news-title" class="visually-hidden">
+        Todas las novedades
+      </h2>
     )}
     {items.length > 0 ? (
       <div data-news-browser>
@@ -105,7 +101,7 @@ const items = leadFirst(publishedNews(await getCollection('news'))).slice(0, ful
                     <h3>
                       <a href={href}>{data.title}</a>
                     </h3>
-                    {lead && <p class="news-album-summary">{data.summary}</p>}
+                    <p class="news-album-summary">{data.summary}</p>
                     {lead && (
                       <a class="news-album-button" href={href}>
                         Ver fotos y nota<span class="visually-hidden">: {data.title}</span>
