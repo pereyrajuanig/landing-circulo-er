@@ -1,3 +1,4 @@
+import { readFile } from 'node:fs/promises';
 import { file, type Loader } from 'astro/loaders';
 import { editorialRuntimeConfig, EDITORIAL_API_VERSION } from '../../config/editorial.mjs';
 import { normalizeEditorialNews } from '../lib/editorial-content.mjs';
@@ -40,8 +41,16 @@ export function editorialNewsLoader(): Loader {
         );
       const payload = await response.json();
       const documents = normalizeEditorialNews(payload.result, config);
+      // Notas cargadas en el repositorio que todavía no están en el panel (repoOnly).
+      // Si una nota con el mismo id existe en Sanity, manda la del panel.
+      const local = JSON.parse(await readFile('src/content/news.json', 'utf8')) as {
+        id: string;
+        repoOnly?: boolean;
+      }[];
+      const sanityIds = new Set(documents.map((document) => document.id));
+      const repoOnly = local.filter((item) => item.repoOnly && !sanityIds.has(item.id));
       const parsed = await Promise.all(
-        documents.map(async (document) => ({
+        [...documents, ...repoOnly].map(async (document) => ({
           id: document.id,
           data: await parseData({ id: document.id, data: document }),
         })),
@@ -49,7 +58,10 @@ export function editorialNewsLoader(): Loader {
       store.clear();
       for (const { id, data } of parsed) store.set({ id, data, digest: generateDigest(data) });
       logger.info(
-        parsed.length + ' publicaciones leídas de Sanity; los borradores permanecen privados.',
+        documents.length +
+          ' publicaciones leídas de Sanity y ' +
+          repoOnly.length +
+          ' del repositorio; los borradores permanecen privados.',
       );
     },
   };

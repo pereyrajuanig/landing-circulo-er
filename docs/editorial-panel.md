@@ -103,3 +103,7 @@ Dependencias fijadas en `studio/package-lock.json`. Se corrigieron tres avisos a
 Referencias: [IDs y rutas de Sanity](https://www.sanity.io/docs/content-lake/ids), [Astro estático y actualizaciones](https://www.sanity.io/docs/astro/static-and-server-rendering), [planes y roles](https://www.sanity.io/pricing).
 
 Validación local final: 22 Node, fixture editorial aislada y 40 Chromium por cada modo CSP aprobados. CMS real: Inicio, índice y cuatro fichas en 1280/390 px con fotos locales, sin desbordes ni errores JS. Un dataset inexistente devuelve HTTP404 y detiene el build sin recuperación implícita. Formato: los archivos de esta rama se verifican; el chequeo global local también encuentra pnpm-lock.yaml preexistente y ajeno al lote, que se conserva sin editar. Los PDF se renderizaron completos; 145 campos y estados lógicos conservados.
+
+## Notas cargadas en el repositorio (repoOnly)
+
+Producción lee las novedades de Sanity (`NEWS_SOURCE=sanity`). Las notas de `src/content/news.json` marcadas con `"repoOnly": true` también se publican, aunque no estén en el panel: sirven para notas armadas desde el repositorio (por ejemplo, a partir de publicaciones de Facebook) mientras no se carguen en Sanity. Si una nota con el mismo `id` existe en Sanity, se usa la del panel. Para retirar una nota repoOnly, quitarla del JSON o sacarle la marca.

@@ -24,7 +24,8 @@
     "status": "published",
     "publishedAt": "2026-12-10T15:05:00-03:00",
     "eventDate": "2026-12-10",
-    "featured": true
+    "featured": true,
+    "repoOnly": true
   },
   {
     "id": "saludo-dia-del-policia-retirado-2026",
@@ -46,7 +47,8 @@
     "category": "noticia",
     "status": "published",
     "publishedAt": "2026-12-11T07:23:00-03:00",
-    "eventDate": "2026-12-11"
+    "eventDate": "2026-12-11",
+    "repoOnly": true
   },
   {
     "id": "concordia-complejo-habitacional",
@@ -70,7 +72,8 @@
     ],
     "category": "logro",
     "status": "published",
-    "publishedAt": "2026-12-07T21:56:00-03:00"
+    "publishedAt": "2026-12-07T21:56:00-03:00",
+    "repoOnly": true
   },
   {
     "id": "gualeguaychu-salon-jose-gareca-hernandez",
@@ -93,7 +96,8 @@
     ],
     "category": "logro",
     "status": "published",
-    "publishedAt": "2026-12-06T18:20:00-03:00"
+    "publishedAt": "2026-12-06T18:20:00-03:00",
+    "repoOnly": true
   },
   {
     "id": "federal-nuevas-instalaciones",
@@ -110,7 +114,8 @@
     ],
     "category": "logro",
     "status": "published",
-    "publishedAt": "2026-10-28T15:26:00-03:00"
+    "publishedAt": "2026-10-28T15:26:00-03:00",
+    "repoOnly": true
   },
   {
     "id": "asamblea-general-ordinaria-federal",
@@ -131,7 +136,8 @@
     ],
     "category": "noticia",
     "status": "published",
-    "publishedAt": "2026-10-28T11:18:00-03:00"
+    "publishedAt": "2026-10-28T11:18:00-03:00",
+    "repoOnly": true
   },
   {
     "id": "oser-caja-y-caysper-en-la-asamblea",
@@ -147,7 +153,8 @@
     ],
     "category": "noticia",
     "status": "published",
-    "publishedAt": "2026-10-28T12:31:00-03:00"
+    "publishedAt": "2026-10-28T12:31:00-03:00",
+    "repoOnly": true
   },
   {
     "id": "campeones-de-bochas",
@@ -165,7 +172,8 @@
     ],
     "category": "logro",
     "status": "published",
-    "publishedAt": "2026-10-28T15:09:00-03:00"
+    "publishedAt": "2026-10-28T15:09:00-03:00",
+    "repoOnly": true
   },
   {
     "id": "diamante-50-anos",
@@ -190,7 +198,8 @@
     "category": "logro",
     "status": "published",
     "publishedAt": "2026-05-20T13:47:00-03:00",
-    "eventDate": "2026-05-16"
+    "eventDate": "2026-05-16",
+    "repoOnly": true
   },
   {
     "id": "federacion-recetas-medicas",
@@ -207,7 +216,8 @@
     "category": "noticia",
     "status": "published",
     "publishedAt": "2026-06-01T16:45:00-03:00",
-    "eventDate": "2026-06-04"
+    "eventDate": "2026-06-04",
+    "repoOnly": true
   },
   {
     "id": "encuentros-de-mujeres-retiradas-y-pensionadas",
@@ -231,7 +241,8 @@
     "category": "noticia",
     "status": "published",
     "publishedAt": "2026-08-13T10:56:00-03:00",
-    "sourceContext": "Esta nota reúne publicaciones de las filiales de julio y agosto de 2026."
+    "sourceContext": "Esta nota reúne publicaciones de las filiales de julio y agosto de 2026.",
+    "repoOnly": true
   },
   {
     "id": "concordia-espacio-y-encuentros",
