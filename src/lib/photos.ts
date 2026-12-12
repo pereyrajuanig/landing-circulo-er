@@ -154,6 +154,8 @@ export interface SitePhoto {
   kind: 'institutional' | 'reference';
   credit: string;
   source?: string;
+  /** 'top' mantiene visible la parte de arriba (carteles, cartas) cuando la foto se recorta. */
+  focus?: 'top';
 }
 export const photos: Record<string, SitePhoto> = Object.fromEntries(
   Object.entries(stockPhotos).map(([key, photo]) => [
@@ -408,10 +410,11 @@ photos['news-parana-transposicion-de-mando'] = {
 photos['news-parana-dia-del-policia-retirado'] = {
   src: news01,
   title: 'Paraná · Día del Policía Retirado',
-  alt: 'Mensaje del presidente del Círculo por el Día del Policía Retirado.',
+  alt: 'Carta del presidente del Círculo, Comisario General Luis Orlando Núñez, por el Día del Policía Retirado.',
   note: 'Paraná · Día del Policía Retirado.',
   kind: 'institutional',
   credit: 'Foto publicada en Facebook por el Círculo',
+  focus: 'top',
 };
 photos['news-concordia-complejo-habitacional'] = {
   src: news02,
@@ -477,6 +480,65 @@ photos['news-concordia-encuentro-mujeres'] = {
   kind: 'institutional',
   credit: 'Foto publicada en Facebook por el Círculo',
 };
+
+// Galerías de las novedades: una carpeta con fotos nombradas <nota>-<origen>-<n>.jpg.
+const newsGalleryFiles = import.meta.glob<{ default: ImageMetadata }>(
+  '../assets/news/gallery/*.jpg',
+  {
+    eager: true,
+  },
+);
+const newsGalleryText: Record<string, { title: string; alt: string }> = {
+  'asumio-la-nueva-comision-directiva': {
+    title: 'Paraná · asunción',
+    alt: 'Firma del acta en el acto de asunción de la nueva Comisión Directiva, en Paraná.',
+  },
+  'concordia-complejo-habitacional': {
+    title: 'Concordia · complejo habitacional',
+    alt: 'Inauguración del complejo habitacional de la Filial Concordia.',
+  },
+  'gualeguaychu-salon-jose-gareca-hernandez': {
+    title: 'Gualeguaychú · salón multieventos',
+    alt: 'Inauguración del salón multieventos de la Filial Gualeguaychú.',
+  },
+  'asamblea-general-ordinaria-federal': {
+    title: 'Federal · asamblea',
+    alt: 'Asamblea General Ordinaria del Círculo en Federal.',
+  },
+  'oser-caja-y-caysper-en-la-asamblea': {
+    title: 'Federal · asamblea',
+    alt: 'Asociados durante la Asamblea del Círculo en Federal.',
+  },
+  'campeones-de-bochas': {
+    title: 'Círculo · bochas',
+    alt: 'Entrega de premios a los campeones de bochas del Círculo.',
+  },
+  'diamante-50-anos': {
+    title: 'Diamante · 50 años',
+    alt: 'Celebración de los 50 años de la Filial Diamante.',
+  },
+  'encuentros-de-mujeres-retiradas-y-pensionadas': {
+    title: 'Concordia · encuentro',
+    alt: 'Encuentro de camaradería de retiradas y pensionadas en Concordia.',
+  },
+};
+for (const [path, file] of Object.entries(newsGalleryFiles)) {
+  const name = path
+    .split('/')
+    .pop()!
+    .replace(/\.jpg$/, '');
+  const note = Object.keys(newsGalleryText).find((id) => name.startsWith(id + '-'));
+  if (!note) throw new Error('Foto de galería sin nota: ' + name);
+  const { title, alt } = newsGalleryText[note];
+  photos['news-gallery-' + name] = {
+    src: file.default,
+    title,
+    alt,
+    note: title + '.',
+    kind: 'institutional',
+    credit: 'Foto publicada en Facebook por el Círculo',
+  };
+}
 
 export const servicePhotoKeys: Record<string, string> = {
   salud: 'parana-consultorio-02',

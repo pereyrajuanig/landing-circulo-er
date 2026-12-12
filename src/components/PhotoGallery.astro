@@ -11,10 +11,12 @@ type Props =
       stayId?: never;
       id?: string;
       compact?: boolean;
+      mosaic?: boolean;
     };
 const { stayId, photoKeys, title, note: customNote } = Astro.props;
 const id = 'id' in Astro.props ? (Astro.props.id ?? 'gallery') : 'gallery';
-const compact = 'compact' in Astro.props && Astro.props.compact;
+const mosaic = 'mosaic' in Astro.props && Boolean(Astro.props.mosaic);
+const compact = mosaic || ('compact' in Astro.props && Astro.props.compact);
 const headingId = id + '-title';
 const dialogId = id + '-dialog';
 const dialogTitleId = dialogId + '-title';
@@ -70,58 +72,108 @@ const note =
       </div>
     </div>
   )}
-  <PhotoRail
-    id={id + '-track'}
-    label={heading}
-    count={photos.length}
-    trackClass={
-      photos.length === 1 ? 'photo-gallery-grid photo-gallery-single' : 'photo-gallery-grid'
-    }
-  >
-    {photos.map((photo) => (
-      <figure data-site-photo data-photo-kind={photo.kind} data-photo-key={photo.key}>
-        <a
-          href={photo.full.src}
-          target="_blank"
-          rel="noopener noreferrer"
-          data-gallery-open
-          data-title={photo.title}
-          data-alt={photo.alt}
-          data-width={photo.full.attributes.width}
-          data-height={photo.full.attributes.height}
-          data-source={photo.source}
-          data-credit={photo.credit}
-          aria-label={'Ampliar: ' + photo.title}
-          aria-haspopup="dialog"
-          aria-controls={dialogId}
+  {mosaic ? (
+    <div class="photo-gallery-mosaic article-gallery">
+      {photos.map((photo, index) => (
+        <figure
+          data-site-photo
+          data-photo-kind={photo.kind}
+          data-photo-key={photo.key}
+          data-photo-focus={photo.focus}
+          class:list={{ 'mosaic-feature': index === 0 && photos.length > 2 }}
         >
-          <Image
-            src={photo.src}
-            alt={photo.alt}
-            format="webp"
-            quality={78}
-            width={Math.min(1440, photo.src.width)}
-            widths={[
-              ...new Set(
-                [480, 960, Math.min(1440, photo.src.width)].filter(
-                  (value) => value <= photo.src.width,
+          <a
+            href={photo.full.src}
+            target="_blank"
+            rel="noopener noreferrer"
+            data-gallery-open
+            data-title={photo.title}
+            data-alt={photo.alt}
+            data-width={photo.full.attributes.width}
+            data-height={photo.full.attributes.height}
+            data-source={photo.source}
+            data-credit={photo.credit}
+            aria-label={'Ampliar foto ' + (index + 1) + ' de ' + photos.length + ': ' + photo.title}
+            aria-haspopup="dialog"
+            aria-controls={dialogId}
+          >
+            <Image
+              src={photo.src}
+              alt={photo.alt}
+              format="webp"
+              quality={78}
+              width={Math.min(1400, photo.src.width)}
+              widths={[
+                ...new Set(
+                  [480, 960, Math.min(1400, photo.src.width)].filter(
+                    (value) => value <= photo.src.width,
+                  ),
                 ),
-              ),
-            ]}
-            sizes={
-              compact
-                ? '(max-width: 800px) calc(100vw - 44px), 42vw'
-                : '(max-width: 800px) calc(100vw - 44px), 760px'
-            }
-            loading="lazy"
-          />
-          <span class="gallery-enlarge" aria-hidden="true">
-            Ampliar ↗
-          </span>
-        </a>
-      </figure>
-    ))}
-  </PhotoRail>
+              ]}
+              sizes="(max-width: 700px) calc(100vw - 40px), (max-width: 1100px) 50vw, 560px"
+              loading="lazy"
+            />
+            <span class="gallery-enlarge" aria-hidden="true">
+              Ampliar ↗
+            </span>
+          </a>
+        </figure>
+      ))}
+    </div>
+  ) : (
+    <PhotoRail
+      id={id + '-track'}
+      label={heading}
+      count={photos.length}
+      trackClass={
+        photos.length === 1 ? 'photo-gallery-grid photo-gallery-single' : 'photo-gallery-grid'
+      }
+    >
+      {photos.map((photo) => (
+        <figure data-site-photo data-photo-kind={photo.kind} data-photo-key={photo.key}>
+          <a
+            href={photo.full.src}
+            target="_blank"
+            rel="noopener noreferrer"
+            data-gallery-open
+            data-title={photo.title}
+            data-alt={photo.alt}
+            data-width={photo.full.attributes.width}
+            data-height={photo.full.attributes.height}
+            data-source={photo.source}
+            data-credit={photo.credit}
+            aria-label={'Ampliar: ' + photo.title}
+            aria-haspopup="dialog"
+            aria-controls={dialogId}
+          >
+            <Image
+              src={photo.src}
+              alt={photo.alt}
+              format="webp"
+              quality={78}
+              width={Math.min(1440, photo.src.width)}
+              widths={[
+                ...new Set(
+                  [480, 960, Math.min(1440, photo.src.width)].filter(
+                    (value) => value <= photo.src.width,
+                  ),
+                ),
+              ]}
+              sizes={
+                compact
+                  ? '(max-width: 800px) calc(100vw - 44px), 42vw'
+                  : '(max-width: 800px) calc(100vw - 44px), 760px'
+              }
+              loading="lazy"
+            />
+            <span class="gallery-enlarge" aria-hidden="true">
+              Ampliar ↗
+            </span>
+          </a>
+        </figure>
+      ))}
+    </PhotoRail>
+  )}
   <dialog id={dialogId} class="photo-dialog" aria-labelledby={dialogTitleId}>
     <div class="photo-dialog-panel">
       <div class="photo-dialog-top">

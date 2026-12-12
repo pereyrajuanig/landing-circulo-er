@@ -5,7 +5,15 @@
     "summary": "Luis Orlando Núñez recibió la presidencia de manos de Hugo Miguel Miño en la sede de Paraná y conducirá el Círculo durante los próximos cuatro años.",
     "branches": ["Paraná"],
     "cover": "news-parana-transposicion-de-mando",
-    "gallery": [],
+    "gallery": [
+      "news-gallery-asumio-la-nueva-comision-directiva-asuncion-02",
+      "news-gallery-asumio-la-nueva-comision-directiva-asuncion-03",
+      "news-gallery-asumio-la-nueva-comision-directiva-asuncion-04",
+      "news-gallery-asumio-la-nueva-comision-directiva-asuncion-06",
+      "news-gallery-asumio-la-nueva-comision-directiva-asuncion-08",
+      "news-gallery-asumio-la-nueva-comision-directiva-asuncion-11",
+      "news-gallery-asumio-la-nueva-comision-directiva-asuncion-13"
+    ],
     "body": [
       "En el Espacio Institucional de la sede de Paraná se realizó el acto de transposición de mando del Círculo. El Comisario General (R) Lic. Hugo Miguel Miño entregó la presidencia al Comisario General (R) Luis Orlando Núñez, que conducirá la institución durante los próximos cuatro años.",
       "En el mismo acto asumió la nueva Comisión Directiva, que acompañará al presidente en esta etapa de gestión.",
@@ -21,15 +29,19 @@
   {
     "id": "saludo-dia-del-policia-retirado-2026",
     "title": "Saludo del presidente por el Día del Policía Retirado",
-    "summary": "El Comisario General Luis Orlando Núñez envió un mensaje de reconocimiento a quienes dedicaron su vida al servicio en la Policía de Entre Ríos.",
+    "summary": "El presidente del Círculo, Comisario General Luis Orlando Núñez, envió una carta de reconocimiento a quienes dedicaron su vida al servicio en la Policía de Entre Ríos.",
     "branches": [],
     "cover": "news-parana-dia-del-policia-retirado",
-    "gallery": [],
+    "gallery": ["news-parana-dia-del-policia-retirado"],
     "body": [
-      "Con motivo del Día del Policía Retirado, el presidente del Círculo, Comisario General Luis Orlando Núñez, hizo llegar un reconocimiento a todos los hombres y mujeres que entregaron años de esfuerzo, compromiso y vocación de servicio a la Policía de Entre Ríos.",
-      "En su mensaje recordó que el retiro cierra una etapa laboral, pero no la vocación: «Quienes vistieron el uniforme ayer siguen siendo parte de la institución hoy, desde otro lugar, pero con el mismo sentido de pertenencia».",
-      "También reafirmó el compromiso del Círculo de fortalecer los vínculos, mantener viva la camaradería y generar espacios de encuentro, participación y acompañamiento.",
-      "¡Feliz Día del Policía en Situación de Retiro!"
+      "Con motivo del Día del Policía Retirado, el presidente del Círculo, Comisario General Luis Orlando Núñez, compartió esta carta con todos los retirados y pensionados. La reproducimos completa.",
+      "En esta fecha tan significativa, quiero hacer llegar un afectuoso y profundo reconocimiento a todos los hombres y mujeres que, a lo largo de su trayectoria, entregaron años de esfuerzo, compromiso y vocación de servicio a la Policía de Entre Ríos.",
+      "El retiro marca el cierre de una etapa laboral, pero de ninguna manera significa el final de una vocación. Porque ser policía no es solamente ejercer una función, portar un uniforme o cumplir un destino institucional; es abrazar valores, construir una identidad y asumir un compromiso con la comunidad que permanece para toda la vida.",
+      "La vocación policial no concluye con el retiro. Sigue viva en cada experiencia compartida, en cada servicio prestado, en las enseñanzas transmitidas a las nuevas generaciones y, fundamentalmente, en el orgullo de haber pertenecido a una institución que forma parte de nuestra historia personal y colectiva.",
+      "Desde el Círculo de Retirados y Pensionados de la Policía de Entre Ríos, reafirmamos nuestro compromiso de fortalecer los vínculos institucionales, mantener viva la camaradería y generar espacios de encuentro, participación y acompañamiento. Porque quienes vistieron el uniforme ayer siguen siendo parte de la institución hoy, desde otro lugar, pero con el mismo sentido de pertenencia.",
+      "Que esta jornada nos encuentre unidos, reconociendo el camino recorrido, honrando nuestra historia y renovando los lazos que nos identifican como integrantes de una misma familia policial.",
+      "¡Feliz Día del Policía en Situación de Retiro!",
+      "Comisario General Luis Orlando Núñez, presidente del Círculo de Retirados y Pensionados de la Policía de Entre Ríos."
     ],
     "category": "noticia",
     "status": "published",
@@ -42,7 +54,13 @@
     "summary": "La filial habilitó un complejo habitacional sin costo para policías que viajan a Concordia por razones de salud.",
     "branches": ["Concordia"],
     "cover": "news-concordia-complejo-habitacional",
-    "gallery": [],
+    "gallery": [
+      "news-gallery-concordia-complejo-habitacional-concordia-01",
+      "news-gallery-concordia-complejo-habitacional-concordia-03",
+      "news-gallery-concordia-complejo-habitacional-concordia-04",
+      "news-gallery-concordia-complejo-habitacional-concordia-05",
+      "news-gallery-concordia-complejo-habitacional-concordia-06"
+    ],
     "body": [
       "La Filial Concordia inauguró su complejo habitacional: cuatro departamentos para alojar sin costo a integrantes de la familia policial de toda la provincia que deban viajar a Concordia por razones de salud, propias o de un familiar.",
       "El acto contó con la presencia del presidente del Círculo, Comisario General Lic. Hugo Miguel Miño, y del presidente de la filial, Roberto Ducasse, junto a autoridades provinciales y municipales. El padre Gabriel Dri bendijo el nuevo espacio.",
@@ -60,7 +78,13 @@
     "summary": "El nuevo salón «José Gareca Hernández» tiene capacidad para 150 personas y completa la segunda etapa de la filial.",
     "branches": ["Gualeguaychú"],
     "cover": "news-gualeguaychu-salon-multieventos",
-    "gallery": [],
+    "gallery": [
+      "news-gallery-gualeguaychu-salon-jose-gareca-hernandez-gualeguaychu-02",
+      "news-gallery-gualeguaychu-salon-jose-gareca-hernandez-gualeguaychu-03",
+      "news-gallery-gualeguaychu-salon-jose-gareca-hernandez-gualeguaychu-05",
+      "news-gallery-gualeguaychu-salon-jose-gareca-hernandez-gualeguaychu-06",
+      "news-gallery-gualeguaychu-salon-jose-gareca-hernandez-gualeguaychu-08"
+    ],
     "body": [
       "La Filial Gualeguaychú inauguró su nuevo salón multieventos, un espacio para reuniones, celebraciones y actividades con capacidad para 150 personas. Con esta obra quedó habilitada la segunda etapa de construcción de la filial.",
       "El acto fue presidido por el presidente del Círculo, Comisario General Lic. (R) Hugo Miguel Miño, junto al subjefe departamental Gualeguaychú, Comisario Inspector Mauricio Asler, autoridades provinciales y municipales, socios e invitados.",
@@ -94,7 +118,13 @@
     "summary": "Se leyeron las actas, la memoria y el balance 2025/2026, y se eligió a Federación como sede de la asamblea de 2027.",
     "branches": ["Federal"],
     "cover": "news-federal-asamblea-general",
-    "gallery": [],
+    "gallery": [
+      "news-gallery-asamblea-general-ordinaria-federal-asamblea-02",
+      "news-gallery-asamblea-general-ordinaria-federal-asamblea-03",
+      "news-gallery-asamblea-general-ordinaria-federal-asamblea-04",
+      "news-gallery-asamblea-general-ordinaria-federal-asamblea2-02",
+      "news-gallery-asamblea-general-ordinaria-federal-asamblea2-03"
+    ],
     "body": [
       "La ciudad de Federal fue sede de la Asamblea General Ordinaria del Círculo. Durante la jornada se leyeron las actas, la memoria y el balance del período 2025/2026, y se entregaron los informes a las autoridades correspondientes.",
       "También se eligió la sede del próximo encuentro. Se propusieron las filiales de Federación, Santa Elena, Rosario del Tala y Victoria, y por votación de los presentes resultó elegida Federación, que recibirá la Asamblea General Ordinaria de 2027."
@@ -109,7 +139,7 @@
     "summary": "Representantes de la obra social, la Caja de Jubilaciones y CAYSPER presentaron beneficios y atendieron situaciones particulares de los afiliados.",
     "branches": ["Federal"],
     "cover": "news-federal-asamblea-instituciones",
-    "gallery": [],
+    "gallery": ["news-gallery-oser-caja-y-caysper-en-la-asamblea-asamblea-05"],
     "body": [
       "Durante la Asamblea Provincial del Círculo estuvieron presentes representantes del CAYSPER AM, la Obra Social de Entre Ríos (OSER) y la Caja de Jubilaciones y Pensiones de Entre Ríos.",
       "Presentaron distintos beneficios para los asociados y escucharon situaciones particulares, con el objetivo de dar respuestas y avanzar en las consultas planteadas.",
@@ -125,7 +155,10 @@
     "summary": "Felicitamos a quienes ganaron el torneo y representaron al Círculo con compromiso y espíritu deportivo.",
     "branches": [],
     "cover": "news-campeones-de-bochas",
-    "gallery": [],
+    "gallery": [
+      "news-gallery-campeones-de-bochas-bochas-02",
+      "news-gallery-campeones-de-bochas-bochas-03"
+    ],
     "body": [
       "El Círculo felicitó a los campeones de bochas por su desempeño, su compromiso y su espíritu deportivo.",
       "La competencia fue una jornada de encuentro, camaradería e integración. ¡Felicitaciones a los ganadores y a todos los que participaron y representaron al Círculo!"
@@ -140,7 +173,14 @@
     "summary": "Lo festejó con una jornada de salud, teatro y la inauguración de un consultorio, un gimnasio de rehabilitación y un salón social.",
     "branches": ["Diamante"],
     "cover": "news-diamante-50-anos",
-    "gallery": [],
+    "gallery": [
+      "news-gallery-diamante-50-anos-diamante-02",
+      "news-gallery-diamante-50-anos-diamante-03",
+      "news-gallery-diamante-50-anos-diamante-04",
+      "news-gallery-diamante-50-anos-diamante-05",
+      "news-gallery-diamante-50-anos-diamante-07",
+      "news-gallery-diamante-50-anos-diamante-08"
+    ],
     "body": [
       "La Filial Diamante celebró 50 años de vida institucional con una semana de actividades. El martes 12 de mayo hubo una jornada de salud con cardiólogo, nutricionista, podóloga y enfermera, y el jueves 14, una actividad teatral junto al Centro de Jubilados de la provincia.",
       "El sábado 16 de mayo, en la sede de Pedro Serrano 69, se realizó el acto central. Se inauguraron el Consultorio y Gimnasio de Rehabilitación «Jacinto “Cachito” Giménez» y el Salón Social de Usos Múltiples «Rogelio González». Participó el presidente municipal, Ezio Gieco.",
@@ -175,7 +215,14 @@
     "summary": "En Concordia y Federación, retiradas, pensionadas y esposas de retirados se reúnen para compartir, conversar y armar nuevos proyectos.",
     "branches": ["Concordia", "Federación"],
     "cover": "news-concordia-encuentro-mujeres",
-    "gallery": [],
+    "gallery": [
+      "news-gallery-encuentros-de-mujeres-retiradas-y-pensionadas-mujeres-02",
+      "news-gallery-encuentros-de-mujeres-retiradas-y-pensionadas-mujeres-03",
+      "news-gallery-encuentros-de-mujeres-retiradas-y-pensionadas-mujeres-04",
+      "news-gallery-encuentros-de-mujeres-retiradas-y-pensionadas-mujeres-06",
+      "news-gallery-encuentros-de-mujeres-retiradas-y-pensionadas-mujeres-07",
+      "news-gallery-encuentros-de-mujeres-retiradas-y-pensionadas-mujeres-08"
+    ],
     "body": [
       "En Concordia, retiradas y pensionadas organizaron una reunión de camaradería con almuerzo, merienda, juegos y música en vivo. La filial agradeció a Silvia Bordon y Alicia Miño por la idea, que es el puntapié de nuevos proyectos.",
       "En Federación, la filial sumó propuestas para afiliadas, pensionadas, esposas de retirados y todas las mujeres que quieran participar.",
