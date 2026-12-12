@@ -35,6 +35,16 @@ import inst21 from '../assets/institutional/maria-grande-comedor-21.jpg';
 import inst22 from '../assets/institutional/hasenkamp-sede-salon-22.jpg';
 import inst23 from '../assets/institutional/hasenkamp-sede-salon-23.jpg';
 import inst24 from '../assets/institutional/chajari-asesoramiento-24.jpg';
+import news00 from '../assets/news/parana-transposicion-de-mando.jpg';
+import news01 from '../assets/news/parana-dia-del-policia-retirado.jpg';
+import news02 from '../assets/news/concordia-complejo-habitacional.jpg';
+import news03 from '../assets/news/gualeguaychu-salon-multieventos.jpg';
+import news04 from '../assets/news/federal-asamblea-general.jpg';
+import news05 from '../assets/news/federal-asamblea-instituciones.jpg';
+import news06 from '../assets/news/campeones-de-bochas.jpg';
+import news07 from '../assets/news/diamante-50-anos.jpg';
+import news08 from '../assets/news/federacion-recetas-medicas.jpg';
+import news09 from '../assets/news/concordia-encuentro-mujeres.jpg';
 import dossierCaptions from '../content/dossier-photo-captions.json';
 const stockPhotos = {
   comunidad: {
@@ -385,6 +395,88 @@ for (const [path, src] of Object.entries(dossierImages)) {
     photos[key] = { ...existing, src };
   }
 }
+
+// Fotos de novedades publicadas en Facebook por el Círculo y sus filiales.
+photos['news-parana-transposicion-de-mando'] = {
+  src: news00,
+  title: 'Paraná · asunción',
+  alt: 'Acto de transposición de mando en la sede del Círculo en Paraná.',
+  note: 'Paraná · asunción.',
+  kind: 'institutional',
+  credit: 'Foto publicada en Facebook por el Círculo',
+};
+photos['news-parana-dia-del-policia-retirado'] = {
+  src: news01,
+  title: 'Paraná · Día del Policía Retirado',
+  alt: 'Mensaje del presidente del Círculo por el Día del Policía Retirado.',
+  note: 'Paraná · Día del Policía Retirado.',
+  kind: 'institutional',
+  credit: 'Foto publicada en Facebook por el Círculo',
+};
+photos['news-concordia-complejo-habitacional'] = {
+  src: news02,
+  title: 'Concordia · complejo habitacional',
+  alt: 'Integrantes del Círculo celebran la inauguración del complejo habitacional de Concordia.',
+  note: 'Concordia · complejo habitacional.',
+  kind: 'institutional',
+  credit: 'Foto publicada en Facebook por el Círculo',
+};
+photos['news-gualeguaychu-salon-multieventos'] = {
+  src: news03,
+  title: 'Gualeguaychú · salón multieventos',
+  alt: 'Acto de inauguración del salón multieventos de la Filial Gualeguaychú.',
+  note: 'Gualeguaychú · salón multieventos.',
+  kind: 'institutional',
+  credit: 'Foto publicada en Facebook por el Círculo',
+};
+photos['news-federal-asamblea-general'] = {
+  src: news04,
+  title: 'Federal · asamblea',
+  alt: 'Mesa de autoridades durante la Asamblea General Ordinaria en Federal.',
+  note: 'Federal · asamblea.',
+  kind: 'institutional',
+  credit: 'Foto publicada en Facebook por el Círculo',
+};
+photos['news-federal-asamblea-instituciones'] = {
+  src: news05,
+  title: 'Federal · asamblea',
+  alt: 'Asociados reunidos en el salón durante la Asamblea del Círculo en Federal.',
+  note: 'Federal · asamblea.',
+  kind: 'institutional',
+  credit: 'Foto publicada en Facebook por el Círculo',
+};
+photos['news-campeones-de-bochas'] = {
+  src: news06,
+  title: 'Círculo · bochas',
+  alt: 'Campeones de bochas del Círculo con sus premios.',
+  note: 'Círculo · bochas.',
+  kind: 'institutional',
+  credit: 'Foto publicada en Facebook por el Círculo',
+};
+photos['news-diamante-50-anos'] = {
+  src: news07,
+  title: 'Diamante · 50 años',
+  alt: 'Discurso durante el acto por los 50 años de la Filial Diamante.',
+  note: 'Diamante · 50 años.',
+  kind: 'institutional',
+  credit: 'Foto publicada en Facebook por el Círculo',
+};
+photos['news-federacion-recetas-medicas'] = {
+  src: news08,
+  title: 'Federación · atención médica',
+  alt: 'Aviso de atención médica para recetas en la Filial Federación.',
+  note: 'Federación · atención médica.',
+  kind: 'institutional',
+  credit: 'Foto publicada en Facebook por el Círculo',
+};
+photos['news-concordia-encuentro-mujeres'] = {
+  src: news09,
+  title: 'Concordia · encuentro',
+  alt: 'Retiradas y pensionadas reunidas en un encuentro de camaradería en Concordia.',
+  note: 'Concordia · encuentro.',
+  kind: 'institutional',
+  credit: 'Foto publicada en Facebook por el Círculo',
+};
 
 export const servicePhotoKeys: Record<string, string> = {
   salud: 'parana-consultorio-02',

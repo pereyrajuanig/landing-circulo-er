@@ -5,6 +5,7 @@ const load = (name) =>
   JSON.parse(readFileSync(new URL('../../src/content/' + name, import.meta.url), 'utf8'));
 const stays = load('stays.json').sort((a, b) => a.order - b.order);
 const institution = load('institution.json')[0];
+const news = load('news.json');
 
 const test = base.extend({
   page: async ({ page, baseURL }, use) => {
@@ -520,10 +521,11 @@ test('novedades permite consultar memorias del archivo y salones distinguen capa
 }) => {
   await page.goto('/novedades/');
   const items = page.locator('[data-news-item]:visible');
-  await expect(items).toHaveCount(4);
+  const published = news.filter((item) => item.status === 'published').length;
+  await expect(items).toHaveCount(published);
   await expect(page.locator('.news-flag', { hasText: 'Rosario del Tala' })).toHaveCount(1);
   await expect(page.getByText('Las fechas indican cuándo se publicó cada nota')).toHaveCount(0);
-  await page.getByLabel('Buscá una novedad', { exact: true }).fill('FEDERACION');
+  await page.getByLabel('Buscá una novedad', { exact: true }).fill('SALON DE LA FILIAL');
   await expect(items).toHaveCount(1);
   await items
     .getByRole('link', { name: 'Federación hizo mejoras en el salón de la filial', exact: true })

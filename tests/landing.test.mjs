@@ -398,7 +398,7 @@ test('beneficios está unificado y las fichas de destinos siguen navegables', as
     const response = await fetch(new URL('/novedades/' + article.id + '/', origin));
     assert.equal(response.status, 200);
     const html = await response.text();
-    assert(html.includes('Las actividades se realizaron con anterioridad'));
+    if (article.sourceContext) assert(html.includes(article.sourceContext), article.id);
   }
   assert.equal((await fetch(new URL('/novedades/noticia-no-publicada/', origin))).status, 404);
 });

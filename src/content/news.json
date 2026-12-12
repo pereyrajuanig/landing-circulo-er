@@ -1,5 +1,192 @@
 [
   {
+    "id": "asumio-la-nueva-comision-directiva",
+    "title": "Asumió la nueva Comisión Directiva del Círculo",
+    "summary": "Luis Orlando Núñez recibió la presidencia de manos de Hugo Miguel Miño en la sede de Paraná y conducirá el Círculo durante los próximos cuatro años.",
+    "branches": ["Paraná"],
+    "cover": "news-parana-transposicion-de-mando",
+    "gallery": [],
+    "body": [
+      "En el Espacio Institucional de la sede de Paraná se realizó el acto de transposición de mando del Círculo. El Comisario General (R) Lic. Hugo Miguel Miño entregó la presidencia al Comisario General (R) Luis Orlando Núñez, que conducirá la institución durante los próximos cuatro años.",
+      "En el mismo acto asumió la nueva Comisión Directiva, que acompañará al presidente en esta etapa de gestión.",
+      "Estuvieron presentes el jefe de Policía, Comisario General Lic. Claudio Omar González; el subjefe, Comisario General Lic. Juan Marcelo Claucich; ex autoridades policiales; presidentes de otras instituciones policiales y de las filiales, además de retirados, pensionados e integrantes de las comisiones saliente y entrante.",
+      "La ceremonia fue también un momento para agradecer el trabajo de la comisión saliente y renovar el compromiso de construir un Círculo presente, cercano y al servicio de sus afiliados y sus familias."
+    ],
+    "category": "noticia",
+    "status": "published",
+    "publishedAt": "2026-12-10T15:05:00-03:00",
+    "eventDate": "2026-12-10",
+    "featured": true
+  },
+  {
+    "id": "saludo-dia-del-policia-retirado-2026",
+    "title": "Saludo del presidente por el Día del Policía Retirado",
+    "summary": "El Comisario General Luis Orlando Núñez envió un mensaje de reconocimiento a quienes dedicaron su vida al servicio en la Policía de Entre Ríos.",
+    "branches": [],
+    "cover": "news-parana-dia-del-policia-retirado",
+    "gallery": [],
+    "body": [
+      "Con motivo del Día del Policía Retirado, el presidente del Círculo, Comisario General Luis Orlando Núñez, hizo llegar un reconocimiento a todos los hombres y mujeres que entregaron años de esfuerzo, compromiso y vocación de servicio a la Policía de Entre Ríos.",
+      "En su mensaje recordó que el retiro cierra una etapa laboral, pero no la vocación: «Quienes vistieron el uniforme ayer siguen siendo parte de la institución hoy, desde otro lugar, pero con el mismo sentido de pertenencia».",
+      "También reafirmó el compromiso del Círculo de fortalecer los vínculos, mantener viva la camaradería y generar espacios de encuentro, participación y acompañamiento.",
+      "¡Feliz Día del Policía en Situación de Retiro!"
+    ],
+    "category": "noticia",
+    "status": "published",
+    "publishedAt": "2026-12-11T07:23:00-03:00",
+    "eventDate": "2026-12-11"
+  },
+  {
+    "id": "concordia-complejo-habitacional",
+    "title": "Concordia inauguró cuatro departamentos para la familia policial",
+    "summary": "La filial habilitó un complejo habitacional sin costo para policías que viajan a Concordia por razones de salud.",
+    "branches": ["Concordia"],
+    "cover": "news-concordia-complejo-habitacional",
+    "gallery": [],
+    "body": [
+      "La Filial Concordia inauguró su complejo habitacional: cuatro departamentos para alojar sin costo a integrantes de la familia policial de toda la provincia que deban viajar a Concordia por razones de salud, propias o de un familiar.",
+      "El acto contó con la presencia del presidente del Círculo, Comisario General Lic. Hugo Miguel Miño, y del presidente de la filial, Roberto Ducasse, junto a autoridades provinciales y municipales. El padre Gabriel Dri bendijo el nuevo espacio.",
+      "Según explicó Ducasse, también podrán usar los departamentos policías en actividad y efectivos de otros departamentos de Entre Ríos, siempre que haya lugar. La prioridad es acompañar a quienes viajan por salud.",
+      "La filial anunció además un salón de usos múltiples para la familia policial de Concordia.",
+      "Si necesitás alojarte, consultá en la Filial Concordia la disponibilidad y cómo pedir el lugar."
+    ],
+    "category": "logro",
+    "status": "published",
+    "publishedAt": "2026-12-07T21:56:00-03:00"
+  },
+  {
+    "id": "gualeguaychu-salon-jose-gareca-hernandez",
+    "title": "Gualeguaychú inauguró su salón multieventos",
+    "summary": "El nuevo salón «José Gareca Hernández» tiene capacidad para 150 personas y completa la segunda etapa de la filial.",
+    "branches": ["Gualeguaychú"],
+    "cover": "news-gualeguaychu-salon-multieventos",
+    "gallery": [],
+    "body": [
+      "La Filial Gualeguaychú inauguró su nuevo salón multieventos, un espacio para reuniones, celebraciones y actividades con capacidad para 150 personas. Con esta obra quedó habilitada la segunda etapa de construcción de la filial.",
+      "El acto fue presidido por el presidente del Círculo, Comisario General Lic. (R) Hugo Miguel Miño, junto al subjefe departamental Gualeguaychú, Comisario Inspector Mauricio Asler, autoridades provinciales y municipales, socios e invitados.",
+      "Hubo palabras de bienvenida de Julio César Fernández, integrante de la filial, la bendición del salón y el descubrimiento de placas.",
+      "El salón lleva el nombre «José Gareca Hernández», en reconocimiento a quien formó parte de este sueño."
+    ],
+    "category": "logro",
+    "status": "published",
+    "publishedAt": "2026-12-06T18:20:00-03:00"
+  },
+  {
+    "id": "federal-nuevas-instalaciones",
+    "title": "Federal inauguró las nuevas instalaciones de su filial",
+    "summary": "El edificio suma habitaciones con baño privado, oficinas y un salón multieventos para afiliados y sus familias.",
+    "branches": ["Federal"],
+    "cover": "federal-nueva-sede-15",
+    "gallery": [],
+    "body": [
+      "La Filial Federal inauguró sus nuevas instalaciones. El edificio tiene habitaciones con baño privado, oficinas y un salón multieventos, pensados para retirados, pensionados y sus familias.",
+      "La ceremonia fue encabezada por el presidente del Círculo, Crio. Gral. (R) Lic. Hugo Miguel Miño, y el presidente de la filial, junto a autoridades policiales y representantes de la institución.",
+      "Durante el año, la obra sumó habitaciones y un área de salud para brindar más servicios a los afiliados.",
+      "Si querés conocer el espacio o consultar por alojamiento, comunicate con la filial o con la sede central."
+    ],
+    "category": "logro",
+    "status": "published",
+    "publishedAt": "2026-10-28T15:26:00-03:00"
+  },
+  {
+    "id": "asamblea-general-ordinaria-federal",
+    "title": "Asamblea General Ordinaria en Federal",
+    "summary": "Se leyeron las actas, la memoria y el balance 2025/2026, y se eligió a Federación como sede de la asamblea de 2027.",
+    "branches": ["Federal"],
+    "cover": "news-federal-asamblea-general",
+    "gallery": [],
+    "body": [
+      "La ciudad de Federal fue sede de la Asamblea General Ordinaria del Círculo. Durante la jornada se leyeron las actas, la memoria y el balance del período 2025/2026, y se entregaron los informes a las autoridades correspondientes.",
+      "También se eligió la sede del próximo encuentro. Se propusieron las filiales de Federación, Santa Elena, Rosario del Tala y Victoria, y por votación de los presentes resultó elegida Federación, que recibirá la Asamblea General Ordinaria de 2027."
+    ],
+    "category": "noticia",
+    "status": "published",
+    "publishedAt": "2026-10-28T11:18:00-03:00"
+  },
+  {
+    "id": "oser-caja-y-caysper-en-la-asamblea",
+    "title": "OSER, la Caja y CAYSPER respondieron consultas en la Asamblea",
+    "summary": "Representantes de la obra social, la Caja de Jubilaciones y CAYSPER presentaron beneficios y atendieron situaciones particulares de los afiliados.",
+    "branches": ["Federal"],
+    "cover": "news-federal-asamblea-instituciones",
+    "gallery": [],
+    "body": [
+      "Durante la Asamblea Provincial del Círculo estuvieron presentes representantes del CAYSPER AM, la Obra Social de Entre Ríos (OSER) y la Caja de Jubilaciones y Pensiones de Entre Ríos.",
+      "Presentaron distintos beneficios para los asociados y escucharon situaciones particulares, con el objetivo de dar respuestas y avanzar en las consultas planteadas.",
+      "Si tenés una consulta sobre OSER o sobre tu jubilación, acercate a tu filial o a la sede central para que te orienten."
+    ],
+    "category": "noticia",
+    "status": "published",
+    "publishedAt": "2026-10-28T12:31:00-03:00"
+  },
+  {
+    "id": "campeones-de-bochas",
+    "title": "Campeones de bochas",
+    "summary": "Felicitamos a quienes ganaron el torneo y representaron al Círculo con compromiso y espíritu deportivo.",
+    "branches": [],
+    "cover": "news-campeones-de-bochas",
+    "gallery": [],
+    "body": [
+      "El Círculo felicitó a los campeones de bochas por su desempeño, su compromiso y su espíritu deportivo.",
+      "La competencia fue una jornada de encuentro, camaradería e integración. ¡Felicitaciones a los ganadores y a todos los que participaron y representaron al Círculo!"
+    ],
+    "category": "logro",
+    "status": "published",
+    "publishedAt": "2026-10-28T15:09:00-03:00"
+  },
+  {
+    "id": "diamante-50-anos",
+    "title": "La Filial Diamante celebró sus 50 años",
+    "summary": "Lo festejó con una jornada de salud, teatro y la inauguración de un consultorio, un gimnasio de rehabilitación y un salón social.",
+    "branches": ["Diamante"],
+    "cover": "news-diamante-50-anos",
+    "gallery": [],
+    "body": [
+      "La Filial Diamante celebró 50 años de vida institucional con una semana de actividades. El martes 12 de mayo hubo una jornada de salud con cardiólogo, nutricionista, podóloga y enfermera, y el jueves 14, una actividad teatral junto al Centro de Jubilados de la provincia.",
+      "El sábado 16 de mayo, en la sede de Pedro Serrano 69, se realizó el acto central. Se inauguraron el Consultorio y Gimnasio de Rehabilitación «Jacinto “Cachito” Giménez» y el Salón Social de Usos Múltiples «Rogelio González». Participó el presidente municipal, Ezio Gieco.",
+      "El presidente de la filial, Francisco Gastiasoro, recordó que el Círculo en Diamante nació el 16 de mayo de 1976, cuando un grupo de retirados se organizó para acompañar a pensionadas y viudas de policías. En 1989 compraron el terreno donde hoy está la sede.",
+      "La celebración cerró con una cena de camaradería."
+    ],
+    "category": "logro",
+    "status": "published",
+    "publishedAt": "2026-05-20T13:47:00-03:00",
+    "eventDate": "2026-05-16"
+  },
+  {
+    "id": "federacion-recetas-medicas",
+    "title": "Federación: atención médica para recetas los jueves",
+    "summary": "La Dra. Clarisa Burna Seijas confecciona recetas para afiliados y pensionadas los jueves de 11 a 12 en la oficina de la filial.",
+    "branches": ["Federación"],
+    "cover": "news-federacion-recetas-medicas",
+    "gallery": [],
+    "body": [
+      "Desde el jueves 4 de junio, la Filial Federación ofrece un nuevo servicio para sus afiliados y pensionadas: la Dra. Clarisa Burna Seijas atiende los jueves de 11 a 12 en la oficina del Círculo, en Santa Fe 629, para hacer las recetas de medicamentos indicados o de tratamientos que deban continuar.",
+      "Para consultas, comunicate con la secretaría del Círculo en Federación al 3456-498268.",
+      "Antes de ir, confirmá en la filial que el día y el horario sigan vigentes."
+    ],
+    "category": "noticia",
+    "status": "published",
+    "publishedAt": "2026-06-01T16:45:00-03:00",
+    "eventDate": "2026-06-04"
+  },
+  {
+    "id": "encuentros-de-mujeres-retiradas-y-pensionadas",
+    "title": "Encuentros de mujeres retiradas y pensionadas",
+    "summary": "En Concordia y Federación, retiradas, pensionadas y esposas de retirados se reúnen para compartir, conversar y armar nuevos proyectos.",
+    "branches": ["Concordia", "Federación"],
+    "cover": "news-concordia-encuentro-mujeres",
+    "gallery": [],
+    "body": [
+      "En Concordia, retiradas y pensionadas organizaron una reunión de camaradería con almuerzo, merienda, juegos y música en vivo. La filial agradeció a Silvia Bordon y Alicia Miño por la idea, que es el puntapié de nuevos proyectos.",
+      "En Federación, la filial sumó propuestas para afiliadas, pensionadas, esposas de retirados y todas las mujeres que quieran participar.",
+      "Si te interesa sumarte, consultá en tu filial por los próximos encuentros."
+    ],
+    "category": "noticia",
+    "status": "published",
+    "publishedAt": "2026-08-13T10:56:00-03:00",
+    "sourceContext": "Esta nota reúne publicaciones de las filiales de julio y agosto de 2026."
+  },
+  {
     "id": "concordia-espacio-y-encuentros",
     "title": "Concordia inauguró un espacio para su filial",
     "summary": "Un convenio permitió a la filial contar con un lugar para sus actividades y encuentros.",
