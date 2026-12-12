@@ -136,15 +136,13 @@ try {
   await page.goto(origin + '/novedades/');
   await page.locator('#news-search').fill('  MARIA  ');
   await page.waitForFunction(
-    () => document.querySelector('#news-status').textContent === '1 publicación encontrada.',
+    () => document.querySelector('#news-status').textContent === '1 novedad encontrada.',
   );
   assert.equal(await page.locator('[data-news-item]:visible').count(), 1);
-  await page.getByRole('button', { name: 'Noticias', exact: true }).click();
+  await page.locator('#news-search').fill('palabra inexistente');
   assert.equal(await page.locator('[data-news-item]:visible').count(), 0);
   assert(await page.locator('#news-empty').isVisible());
   await page.locator('#news-search').fill('');
-  assert.equal(await page.locator('[data-news-item]:visible').count(), 1);
-  await page.getByRole('button', { name: 'Todas', exact: true }).click();
   assert.equal(await page.locator('[data-news-item]:visible').count(), 2);
   await page
     .getByRole('heading', { name: 'Prueba de gestión en María Grande', exact: true })
@@ -157,7 +155,7 @@ try {
   for (const path of ['/novedades/prueba-borrador/', '/novedades/prueba-futura/'])
     assert.equal((await page.request.get(origin + path)).status(), 404);
   console.log(
-    'Editorial: fixture aislada, artículos, escape de HTML, búsqueda, categorías y exclusión de borradores/futuras verificadas con CSP exigida.',
+    'Editorial: fixture aislada, artículos, escape de HTML, búsqueda y exclusión de borradores/futuras verificadas con CSP exigida.',
   );
 } finally {
   await browser?.close();

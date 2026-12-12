@@ -4,7 +4,7 @@ import { normalizeEditorialNews } from '../lib/editorial-content.mjs';
 const photo =
   '{alt,caption,credit,kind,"url":asset->url,"width":asset->metadata.dimensions.width,"height":asset->metadata.dimensions.height}';
 const query =
-  '*[_type == "publication" && !(_id in path("drafts.**")) && !(_id in path("versions.**"))]{_id,"id":slug.current,title,summary,category,publishedAt,body,sourceContext,facebookUrl,"coverImage":cover' +
+  '*[_type == "publication" && !(_id in path("drafts.**")) && !(_id in path("versions.**"))]{_id,"id":slug.current,title,summary,category,publishedAt,body,sourceContext,branches,eventDate,featured,facebookUrl,"coverImage":cover' +
   photo +
   ',"galleryImages":gallery[]' +
   photo +

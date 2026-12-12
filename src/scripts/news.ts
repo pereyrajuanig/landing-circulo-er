@@ -22,7 +22,7 @@ if (browser) {
     if (empty) empty.hidden = count > 0;
     if (status)
       status.textContent =
-        count === 1 ? '1 publicación encontrada.' : count + ' publicaciones encontradas.';
+        count === 1 ? '1 novedad encontrada.' : count + ' novedades encontradas.';
   };
   search?.addEventListener('input', update);
   filters.forEach((button) =>

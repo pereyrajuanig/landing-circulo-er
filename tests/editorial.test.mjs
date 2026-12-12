@@ -77,3 +77,17 @@ test('contenido incompleto no reemplaza silenciosamente una publicación', () =>
   ])
     assert.throws(() => normalizeEditorialNews([{ ...document(), ...partial }], config));
 });
+test('filiales, fecha de la actividad y destacada se validan', () => {
+  const [item] = normalizeEditorialNews(
+    [{ ...document(), branches: [' Federal '], eventDate: '2026-12-10', featured: true }],
+    config,
+  );
+  assert.deepEqual(item.branches, ['Federal']);
+  assert.equal(item.eventDate, '2026-12-10');
+  assert.equal(item.featured, true);
+  const [plain] = normalizeEditorialNews([document()], config);
+  assert.deepEqual(plain.branches, []);
+  assert.equal(plain.featured, false);
+  assert.throws(() => normalizeEditorialNews([{ ...document(), eventDate: '10/12/2026' }], config));
+  assert.throws(() => normalizeEditorialNews([{ ...document(), branches: 'Federal' }], config));
+});
