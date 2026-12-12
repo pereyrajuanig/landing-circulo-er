@@ -2,16 +2,17 @@
 import { getCollection } from 'astro:content';
 import SectionHeading from './SectionHeading.astro';
 import NewsPhoto from '../NewsPhoto.astro';
-import { publishedNews } from '../../lib/news';
+import { leadFirst, newsDate, publishedNews } from '../../lib/news';
+import '../../styles/news-album.css';
 interface Props {
   full?: boolean;
 }
 const { full = false } = Astro.props;
-const items = publishedNews(await getCollection('news')).slice(0, full ? undefined : 4);
+const items = leadFirst(publishedNews(await getCollection('news'))).slice(0, full ? undefined : 4);
 ---
 
 <section
-  class:list={['ps-section ps-news', { 'home-news': !full }]}
+  class:list={['ps-section ps-news news-album', { 'home-news': !full }]}
   aria-labelledby="ps-news-title"
 >
   <div class="ps-wrap">
@@ -26,9 +27,9 @@ const items = publishedNews(await getCollection('news')).slice(0, full ? undefin
           </h2>
         </div>
         <div>
-          <p>Historias, actividades y trabajo compartido en nuestras filiales.</p>
+          <p>Actividades, logros y encuentros de la sede y las filiales.</p>
           <a class="ps-link" href="/novedades/">
-            Ver todas las publicaciones <span aria-hidden="true">↗</span>
+            Ver todas las novedades <span aria-hidden="true">↗</span>
           </a>
         </div>
       </header>
@@ -36,90 +37,89 @@ const items = publishedNews(await getCollection('news')).slice(0, full ? undefin
       <SectionHeading
         id="ps-news-title"
         eyebrow="La vida del Círculo"
-        title="Noticias y actividades del Círculo"
-        description="Enterate de las novedades y conocé el trabajo de las filiales."
-        href={full ? undefined : '/novedades/'}
-        action="Ver todas las publicaciones"
+        title="Lo que pasa en el Círculo"
+        description="Actividades, logros y encuentros de la sede y las filiales."
       />
-    )}
-    {items.some(({ data }) => data.sourceContext) && (
-      <p class="ps-source">
-        Las fechas indican cuándo se publicó cada nota. Las actividades pueden haber ocurrido antes.
-      </p>
     )}
     {items.length > 0 ? (
       <div data-news-browser>
         {full && (
           <div class="ps-news-tools">
             <label for="news-search">
-              Buscá una publicación
+              Buscá una novedad
               <input
                 id="news-search"
                 type="search"
-                placeholder="Tema o palabra clave"
+                placeholder="Por ejemplo: Federal, viaje, salud"
                 aria-controls="news-list"
               />
             </label>
-            <div class="ps-filters" role="group" aria-label="Filtrar novedades">
-              <button type="button" data-category="all" aria-pressed="true">
-                Todas
-              </button>
-              <button type="button" data-category="noticia" aria-pressed="false">
-                Noticias
-              </button>
-              <button type="button" data-category="logro" aria-pressed="false">
-                Logros de gestión
-              </button>
-            </div>
           </div>
         )}
         <p id="news-status" class="ps-note" role="status" aria-live="polite" aria-atomic="true"></p>
-        <ul id="news-list" class="ps-news-grid">
-          {items.map(({ id, data }) => (
-            <li
-              data-news-item
-              data-title={data.title}
-              data-summary={data.summary}
-              data-category={data.category}
-            >
-              <article>
-                {(data.cover || data.coverImage) && (
-                  <NewsPhoto
-                    image={data.coverImage}
-                    fallback={data.cover}
-                    variant="card"
-                    sizes="(max-width: 700px) 90vw, (max-width: 1100px) 50vw, 36vw"
-                  />
-                )}
-                <div class="ps-news-copy">
-                  <p class="ps-kicker">
-                    {data.category === 'logro' ? 'Logros de gestión' : 'Noticias'}
-                  </p>
-                  <h3>
-                    <a href={'/novedades/' + id + '/'}>{data.title}</a>
-                  </h3>
-                  <p>{data.summary}</p>
-                  <p class="ps-date">
-                    Publicado el{' '}
-                    <time datetime={data.publishedAt}>
-                      {new Date(data.publishedAt).toLocaleDateString('es-AR', {
-                        timeZone: 'America/Argentina/Buenos_Aires',
-                        day: 'numeric',
-                        month: 'long',
-                        year: 'numeric',
-                      })}
-                    </time>
-                  </p>
-                  <a class="ps-link" href={'/novedades/' + id + '/'}>
-                    Leer publicación <span aria-hidden="true">↗</span>
-                  </a>
-                </div>
-              </article>
-            </li>
-          ))}
+        <ul id="news-list" class="news-album-grid">
+          {items.map(({ id, data }, index) => {
+            const date = newsDate(data);
+            const href = '/novedades/' + id + '/';
+            const lead = index === 0;
+            return (
+              <li
+                class:list={['news-album-item', { 'news-album-lead': lead }]}
+                data-news-item
+                data-title={data.title}
+                data-summary={[data.summary, ...data.branches].join(' ')}
+                data-category={data.category}
+              >
+                <article>
+                  {(data.cover || data.coverImage) && (
+                    <div class="news-album-photo">
+                      <NewsPhoto
+                        image={data.coverImage}
+                        fallback={data.cover}
+                        variant="card"
+                        sizes={
+                          lead
+                            ? '(max-width: 700px) 92vw, 1120px'
+                            : '(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 360px'
+                        }
+                      />
+                    </div>
+                  )}
+                  <div class="news-album-copy">
+                    {(data.branches.length > 0 || date) && (
+                      <div class="news-album-meta">
+                        {data.branches.length > 0 && (
+                          <ul class="news-flags" aria-label="Filial">
+                            {data.branches.map((branch) => (
+                              <li class="news-flag">{branch}</li>
+                            ))}
+                          </ul>
+                        )}
+                        {date && (
+                          <time class="news-album-date" datetime={date.iso}>
+                            {date.label}
+                          </time>
+                        )}
+                      </div>
+                    )}
+                    <h3>
+                      <a href={href}>{data.title}</a>
+                    </h3>
+                    {lead && <p class="news-album-summary">{data.summary}</p>}
+                    {lead && (
+                      <a class="news-album-button" href={href}>
+                        Ver fotos y nota<span class="visually-hidden">: {data.title}</span>
+                      </a>
+                    )}
+                  </div>
+                </article>
+              </li>
+            );
+          })}
         </ul>
         <p id="news-empty" hidden>
-          No encontramos publicaciones. Probá con otra palabra o categoría.
+          No encontramos novedades con esa palabra. Probá con otra, por ejemplo el nombre de tu
+          filial.
         </p>
       </div>
     ) : (

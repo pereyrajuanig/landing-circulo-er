@@ -89,6 +89,19 @@ export function normalizeEditorialNews(value, config) {
     const sourceContext = doc.sourceContext
       ? required(doc.sourceContext, 'aclaración', 1500)
       : undefined;
+    const branches = doc.branches ?? [];
+    if (
+      !Array.isArray(branches) ||
+      branches.length > 6 ||
+      branches.some((branch) => typeof branch !== 'string' || !branch.trim() || branch.length > 60)
+    )
+      throw new Error('Filiales editoriales inválidas.');
+    let eventDate;
+    if (doc.eventDate) {
+      eventDate = required(doc.eventDate, 'fecha de la actividad', 10);
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(eventDate) || !Number.isFinite(Date.parse(eventDate)))
+        throw new Error('Fecha de actividad inválida.');
+    }
     return {
       id,
       title: required(doc.title, 'título', 140),
@@ -101,6 +114,9 @@ export function normalizeEditorialNews(value, config) {
       galleryImages: gallery.map((image) => normalizeEditorialImage(image, config)),
       gallery: [],
       sourceContext,
+      branches: branches.map((branch) => branch.trim()),
+      eventDate,
+      featured: doc.featured === true,
       facebookUrl,
     };
   });

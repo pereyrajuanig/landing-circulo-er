@@ -3,6 +3,7 @@
     "id": "concordia-espacio-y-encuentros",
     "title": "Concordia inauguró un espacio para su filial",
     "summary": "Un convenio permitió a la filial contar con un lugar para sus actividades y encuentros.",
+    "branches": ["Concordia"],
     "cover": "concordia-inauguracion-10",
     "gallery": ["concordia-encuentro-social-11"],
     "body": [
@@ -18,6 +19,7 @@
     "id": "federacion-mejoras-y-talleres",
     "title": "Federación hizo mejoras en el salón de la filial",
     "summary": "La filial hizo mejoras en el salón multieventos y organizó talleres y jornadas de salud.",
+    "branches": ["Federación"],
     "cover": "federacion-complejo-habitacional-13",
     "gallery": ["federacion-salud-lentes-talleres-14"],
     "body": [
@@ -34,6 +36,7 @@
     "id": "federal-sede-y-comunidad",
     "title": "Federal impulsó la ampliación de su sede",
     "summary": "La obra incluyó el área de salud. La filial también organizó jornadas y viajes socioculturales.",
+    "branches": ["Federal"],
     "cover": "federal-nueva-sede-15",
     "gallery": ["federal-actividades-16"],
     "body": [
@@ -49,6 +52,7 @@
     "id": "filiales-acompanamiento-y-salud",
     "title": "Salud, talleres y encuentros en tres filiales",
     "summary": "Conocé iniciativas de Diamante, Feliciano y Rosario del Tala y qué podés consultar en cada filial.",
+    "branches": ["Diamante", "Feliciano", "Rosario del Tala"],
     "cover": "diamante-rehabilitacion-obras-18",
     "gallery": ["feliciano-sede-salud-terreno-17", "rosario-del-tala-actividades-12"],
     "body": [

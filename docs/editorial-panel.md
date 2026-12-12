@@ -27,8 +27,10 @@ Actualizado: 3/11/2026. Rama de integración: `codex/panel-editorial`. [PR #17](
 1. Abrir el panel e iniciar sesión con la cuenta que tenga acceso al proyecto.
 2. Entrar en **Publicaciones → Noticias y logros**. Elegir una existente o crear **Noticia o logro**.
 3. Completar **Contenido**: título, categoría, resumen y texto. Separar párrafos con una línea en blanco. No pegar HTML; no hay editor de formato enriquecido.
+   - **Filial o filiales**: dónde ocurrió. Se muestra como banderita sobre la foto. Vacío si es de todo el Círculo.
+   - **Fecha de la actividad**: cuándo ocurrió. Es la fecha que ven los socios. Si no se conoce y la nota tiene una aclaración de archivo, no se muestra ninguna fecha; si no tiene aclaración, se muestra la de publicación.
 4. En **Fotografías**, cargar JPG, PNG o WebP autorizados. Completar procedencia, descripción accesible y crédito. Si es referencia, marcarla como tal. No subir documentos con datos personales.
-5. En **Publicación**, generar una dirección breve y estable. No cambiarla después de compartirla: todavía no hay redirecciones automáticas para cambios de slug. Indicar fecha actual o pasada; no hay publicación programada. Conservar aclaraciones de archivo cuando corresponda.
+5. En **Publicación**, marcar **Destacar en Inicio** si la nota debe aparecer grande y primera (si ninguna está destacada, va la más reciente). Generar una dirección breve y estable. No cambiarla después de compartirla: todavía no hay redirecciones automáticas para cambios de slug. Indicar fecha actual o pasada; no hay publicación programada. Conservar aclaraciones de archivo cuando corresponda.
 6. El trabajo se guarda como borrador. Revisar texto, fotos, condiciones y fechas antes de pulsar **Publicar**.
 7. Tras conectar el webhook, esperar el build de Vercel y comprobar Inicio, Novedades y la ficha. Un guardado de borrador no debe disparar una publicación.
 8. Para retirar del sitio, usar **Despublicar** desde las acciones del documento y comprobar el despliegue siguiente. No basta borrar una foto o modificar el resumen.

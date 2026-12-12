@@ -6,7 +6,7 @@ import { once } from 'node:events';
 import { validateSite } from '../scripts/check-build.mjs';
 import { normalize, branchStatus } from '../src/lib/search.ts';
 import { mailTo } from '../src/lib/contact.ts';
-import { publishedNews, matchesNews } from '../src/lib/news.ts';
+import { publishedNews, matchesNews, leadFirst, newsDate } from '../src/lib/news.ts';
 import { getDeployment, PRODUCTION_SITE } from '../config/seo.mjs';
 import { validateSecurity } from '../scripts/check-security.mjs';
 
@@ -446,4 +446,25 @@ test('las fotografías propias conservan su localidad y las referencias siguen i
     assert(doc.includes('Foto:'), id);
     assert(!doc.includes('data-photo-kind="institutional"'), id);
   }
+});
+
+test('la novedad destacada va primera y la fecha visible es la de la actividad', () => {
+  const item = (id, featured = false) => ({ id, data: { featured } });
+  assert.deepEqual(
+    leadFirst([item('a'), item('b', true), item('c')]).map(({ id }) => id),
+    ['b', 'a', 'c'],
+  );
+  assert.deepEqual(
+    leadFirst([item('a'), item('b')]).map(({ id }) => id),
+    ['a', 'b'],
+  );
+  assert.equal(
+    newsDate({ eventDate: '2026-12-10', publishedAt: '2026-12-12T12:00:00Z' })?.label,
+    '10 de diciembre de 2026',
+  );
+  assert.equal(
+    newsDate({ publishedAt: '2026-10-30T12:00:00Z', sourceContext: 'Material de archivo.' }),
+    undefined,
+  );
+  assert.equal(newsDate({ publishedAt: '2026-10-30T12:00:00Z' })?.iso, '2026-10-30T12:00:00Z');
 });

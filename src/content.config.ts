@@ -3,6 +3,7 @@ import { z } from 'astro/zod';
 import { file } from 'astro/loaders';
 import { editorialNewsLoader } from './loaders/editorial-news';
 import { editorialImageSchema } from './lib/editorial-media';
+import { NEWS_BRANCHES } from './lib/news';
 
 const text = z.string().trim().min(1);
 const order = z.number().int().nonnegative();
@@ -79,6 +80,9 @@ const news = defineCollection({
     galleryImages: z.array(editorialImageSchema).max(12).default([]),
     gallery: z.array(text).default([]),
     sourceContext: text.optional(),
+    branches: z.array(z.enum(NEWS_BRANCHES)).max(6).default([]),
+    eventDate: z.iso.date().optional(),
+    featured: z.boolean().default(false),
     facebookUrl: z
       .url()
       .refine((value) => {
