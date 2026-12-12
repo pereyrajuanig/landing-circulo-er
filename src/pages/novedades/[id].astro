@@ -37,7 +37,11 @@ const branchLinks = data.branches.map((branch) => ({
     : undefined,
 }));
 const [lead, ...rest] = data.body;
-const galleryCount = data.gallery.length + data.galleryImages.length;
+const galleryKeys =
+  data.gallery.length > 0
+    ? [...new Set([...(data.cover ? [data.cover] : []), ...data.gallery])]
+    : [];
+const galleryCount = galleryKeys.length + data.galleryImages.length;
 ---
 
 <SitePage
@@ -71,7 +75,8 @@ const galleryCount = data.gallery.length + data.galleryImages.length;
         <p class="news-hero-lead">{data.summary}</p>
         {galleryCount > 0 && (
           <a class="news-hero-link" href="#fotos-de-la-nota">
-            Ver las {galleryCount + (data.cover ? 1 : 0)} fotos <span aria-hidden="true">↓</span>
+            {galleryCount === 1 ? 'Ver la imagen completa' : 'Ver las ' + galleryCount + ' fotos'}{' '}
+            <span aria-hidden="true">↓</span>
           </a>
         )}
       </div>
@@ -156,10 +161,10 @@ const galleryCount = data.gallery.length + data.galleryImages.length;
           <h2 id="fotos-de-la-nota">Fotos de la nota</h2>
           <p>Tocá una foto para verla grande.</p>
         </div>
-        {data.gallery.length > 0 && (
+        {galleryKeys.length > 0 && (
           <PhotoGallery
             id="news-gallery"
-            photoKeys={[...(data.cover ? [data.cover] : []), ...data.gallery]}
+            photoKeys={galleryKeys}
             title={'Fotos: ' + data.title}
             note={data.title + '.'}
             mosaic

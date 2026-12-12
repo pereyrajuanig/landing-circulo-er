@@ -325,3 +325,21 @@
     grid-row: span 2;
   }
 }
+
+/* Cartas y carteles: se ve la parte de arriba al recortar y la imagen completa en la galería. */
+[data-photo-focus='top'] img {
+  object-position: 50% 0;
+}
+.news-gallery .photo-gallery-mosaic:has(> figure:only-child) {
+  grid-template-columns: minmax(0, 720px);
+  grid-auto-rows: auto;
+  justify-content: center;
+}
+.news-gallery .photo-gallery-mosaic > figure:only-child img {
+  height: auto;
+  object-fit: contain;
+}
+.news-gallery .photo-gallery-mosaic > figure:only-child .gallery-enlarge {
+  top: 14px;
+  bottom: auto;
+}

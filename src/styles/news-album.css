@@ -203,3 +203,6 @@
     padding: 24px 20px 28px;
   }
 }
+.news-album [data-photo-focus='top'] img {
+  object-position: 50% 0;
+}

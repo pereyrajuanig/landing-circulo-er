@@ -154,6 +154,8 @@ export interface SitePhoto {
   kind: 'institutional' | 'reference';
   credit: string;
   source?: string;
+  /** 'top' mantiene visible la parte de arriba (carteles, cartas) cuando la foto se recorta. */
+  focus?: 'top';
 }
 export const photos: Record<string, SitePhoto> = Object.fromEntries(
   Object.entries(stockPhotos).map(([key, photo]) => [
@@ -408,10 +410,11 @@ photos['news-parana-transposicion-de-mando'] = {
 photos['news-parana-dia-del-policia-retirado'] = {
   src: news01,
   title: 'Paraná · Día del Policía Retirado',
-  alt: 'Mensaje del presidente del Círculo por el Día del Policía Retirado.',
+  alt: 'Carta del presidente del Círculo, Comisario General Luis Orlando Núñez, por el Día del Policía Retirado.',
   note: 'Paraná · Día del Policía Retirado.',
   kind: 'institutional',
   credit: 'Foto publicada en Facebook por el Círculo',
+  focus: 'top',
 };
 photos['news-concordia-complejo-habitacional'] = {
   src: news02,
