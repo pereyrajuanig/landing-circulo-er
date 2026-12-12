@@ -534,7 +534,7 @@ test('novedades permite consultar memorias del archivo y salones distinguen capa
     'Federación hizo mejoras en el salón de la filial',
   );
   await expect(page.locator('.source-context')).toContainText('es la de publicación');
-  await expect(page.locator('.article-gallery [data-photo-kind="institutional"]')).toHaveCount(1);
+  await expect(page.locator('.article-gallery [data-photo-kind="institutional"]')).toHaveCount(2);
   await page.goto('/novedades/');
   await page.getByLabel('Buscá una novedad', { exact: true }).fill('palabra inexistente');
   await expect(items).toHaveCount(0);
