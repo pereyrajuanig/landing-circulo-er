@@ -83,6 +83,7 @@ const news = defineCollection({
     branches: z.array(z.enum(NEWS_BRANCHES)).max(6).default([]),
     eventDate: z.iso.date().optional(),
     featured: z.boolean().default(false),
+    repoOnly: z.boolean().default(false),
     facebookUrl: z
       .url()
       .refine((value) => {
